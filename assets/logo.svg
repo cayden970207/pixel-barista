@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" shape-rendering="crispEdges">
+  <!-- Pixel Barista: 16x16 pixel-art espresso mug + pixel sparkle (10% safe margin) -->
+  <!-- Warm pixel steam -->
+  <rect x="40" y="16" width="8" height="8" fill="#F6C87A"/>
+  <rect x="48" y="24" width="8" height="8" fill="#F6C87A"/>
+  <rect x="40" y="32" width="8" height="8" fill="#E8A252"/>
+  <rect x="64" y="16" width="8" height="8" fill="#F6C87A"/>
+  <rect x="72" y="24" width="8" height="8" fill="#F6C87A"/>
+  <rect x="64" y="32" width="8" height="8" fill="#E8A252"/>
+  <!-- Cyan pixel sparkle top-right -->
+  <rect x="96" y="20" width="8" height="8" fill="#4DD0C8"/>
+  <rect x="88" y="28" width="8" height="8" fill="#7CE8DF"/>
+  <rect x="96" y="28" width="8" height="8" fill="#FFFFFF"/>
+  <rect x="104" y="28" width="8" height="8" fill="#7CE8DF"/>
+  <rect x="96" y="36" width="8" height="8" fill="#4DD0C8"/>
+
+  <!-- Espresso-plum 1px structural outline (#2A1B24) -->
+  <!-- Rim top -->
+  <rect x="24" y="44" width="64" height="8" fill="#2A1B24"/>
+  <!-- Left wall -->
+  <rect x="16" y="52" width="8" height="44" fill="#2A1B24"/>
+  <!-- Right wall -->
+  <rect x="88" y="52" width="8" height="44" fill="#2A1B24"/>
+  <!-- Handle outer -->
+  <rect x="96" y="56" width="12" height="8" fill="#2A1B24"/>
+  <rect x="104" y="64" width="8" height="20" fill="#2A1B24"/>
+  <rect x="96" y="84" width="12" height="8" fill="#2A1B24"/>
+  <!-- Mug bottom & saucer -->
+  <rect x="24" y="96" width="64" height="8" fill="#2A1B24"/>
+  <rect x="12" y="104" width="88" height="8" fill="#2A1B24"/>
+
+  <!-- Mug interior coffee surface -->
+  <rect x="24" y="52" width="64" height="8" fill="#5A3324"/>
+  <rect x="32" y="52" width="24" height="8" fill="#8C5338"/>
+  <rect x="40" y="52" width="8" height="8" fill="#D9A36C"/>
+
+  <!-- Ceramic cup body (heritage teal-jade + warm cream highlight) -->
+  <rect x="24" y="60" width="64" height="36" fill="#2F8F8B"/>
+  <!-- Sunlit left highlight -->
+  <rect x="24" y="60" width="16" height="36" fill="#4BB2AC"/>
+  <rect x="28" y="64" width="8" height="24" fill="#8EE0D8"/>
+  <!-- Right cool shadow -->
+  <rect x="72" y="60" width="16" height="36" fill="#216B6B"/>
+  <!-- Warm latte heart/pixel diamond emblem on mug -->
+  <rect x="48" y="72" width="8" height="8" fill="#F8E7C8"/>
+  <rect x="56" y="72" width="8" height="8" fill="#F8E7C8"/>
+  <rect x="52" y="80" width="8" height="8" fill="#F6C87A"/>
+  <!-- Handle fill -->
+  <rect x="96" y="64" width="8" height="20" fill="#216B6B"/>
+
+  <!-- Warm saucer highlight -->
+  <rect x="20" y="104" width="72" height="4" fill="#E8C79B"/>
+</svg>

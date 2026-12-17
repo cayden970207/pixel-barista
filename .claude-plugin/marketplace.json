@@ -1,0 +1,40 @@
+{
+  "name": "pixel-barista",
+  "owner": {
+    "name": "cayden970207",
+    "url": "https://github.com/cayden970207"
+  },
+  "metadata": {
+    "description": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game production skills for AI Agents.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "nb3-pixel-character-craft",
+      "source": {
+        "source": "github",
+        "repo": "cayden970207/nb3-pixel-character-craft"
+      },
+      "description": "True-pixel 2D game character sprite sheets (iso8 / topdown4 / side2 + 14 NPC actions) with 12 CC0 Style Starters & 28 CC0 2-Bone IK Mannequins.",
+      "homepage": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    },
+    {
+      "name": "nb3-pixel-scene-craft",
+      "source": {
+        "source": "github",
+        "repo": "cayden970207/nb3-pixel-scene-craft"
+      },
+      "description": "Razor-sharp 5.25x hand-pixeled 2:1 isometric game scenes from 3D greyboxes or 2D layouts, plus zero-re-feed lossless prop patching.",
+      "homepage": "https://github.com/cayden970207/nb3-pixel-scene-craft"
+    },
+    {
+      "name": "pixel-water-and-25d-layers",
+      "source": {
+        "source": "github",
+        "repo": "cayden970207/pixel-water-and-25d-layers"
+      },
+      "description": "Stepped 7/9 FPS pixel water shaders, SDF walkability + elevation, and 2.5D depth occlusion layers for Godot 4 and Web Canvas2D.",
+      "homepage": "https://github.com/cayden970207/pixel-water-and-25d-layers"
+    }
+  ]
+}

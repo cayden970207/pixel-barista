@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+node_modules/
+pixel_chars/
+work_domino/
+tmp/
