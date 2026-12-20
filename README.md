@@ -118,6 +118,7 @@ Curated open-source & indie-friendly tools that pair brilliantly with Pixel Bari
 - **[Lospec Palette List](https://lospec.com/palette-list)** — Community-curated pixel-art color palettes for grounded hue-shifting.
 - **[Kenney Assets](https://kenney.nl/assets)** — Massive library of CC0 public-domain 2D/isometric/UI game assets.
 - **[OpenGameArt](https://opengameart.org/)** — Free & open-source pixel sprites, tilesets, chiptune music, and SFX.
+- **[PixelArtVFX](https://pixelartvfx.com/)** — Free browser-local pixel-art VFX generator, 8-direction sprite sheet studio, pixel water shader playground, and CC0/MIT game SFX & looping BGM.
 
 ### Agent Skill Ecosystems
 - **[Agent Skills CLI (`skills`)](https://github.com/vercel-labs/skills)** — Universal `npx skills add <owner>/<repo>` installer across Antigravity, Claude Code, Cursor, Codex, and 30+ AI coding agents.
