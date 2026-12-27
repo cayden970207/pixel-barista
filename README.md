@@ -36,37 +36,37 @@ Every skill below lives in its **own standalone GitHub repository** — click an
 
 | Skill Repository | Stars | Focus | One-Line Install |
 | :--- | :---: | :--- | :--- |
-| **🎭 [`nb3-pixel-character-craft`](https://github.com/cayden970207/nb3-pixel-character-craft)** | [![Stars](https://img.shields.io/github/stars/cayden970207/nb3-pixel-character-craft?style=flat-square&logo=github)](https://github.com/cayden970207/nb3-pixel-character-craft) | `iso8` / `topdown4` / `side2` (MapleStory) spritesheets + 12 CC0 Starters + 28 CC0 IK Mannequins + 14 NPC Actions | `npx skills add cayden970207/nb3-pixel-character-craft` |
-| **🏛️ [`nb3-pixel-scene-craft`](https://github.com/cayden970207/nb3-pixel-scene-craft)** | [![Stars](https://img.shields.io/github/stars/cayden970207/nb3-pixel-scene-craft?style=flat-square&logo=github)](https://github.com/cayden970207/nb3-pixel-scene-craft) | `2:1` Isometric scenes via `5.25×` Domino Reforge (3D Greybox → Pixel Art, Pure-2D Reskin, Lossless Prop Patching) | `npx skills add cayden970207/nb3-pixel-scene-craft` |
+| **🎭 [`nb3-pixel-character-craft`](https://github.com/cayden970207/nb3-pixel-craft)** | [![Stars](https://img.shields.io/github/stars/cayden970207/nb3-pixel-craft?style=flat-square&logo=github)](https://github.com/cayden970207/nb3-pixel-craft) | `iso8` / `topdown4` / `side2` (side-scroller chibi) spritesheets + 12 CC0 Starters + 28 CC0 IK Mannequins + 14 NPC Actions | `npx skills add cayden970207/nb3-pixel-craft` |
+| **🏛️ [`nb3-pixel-scene-craft`](https://github.com/cayden970207/nb3-pixel-craft/tree/main/skills/nb3-pixel-scene-craft)** | [![Stars](https://img.shields.io/github/stars/cayden970207/nb3-pixel-scene-craft?style=flat-square&logo=github)](https://github.com/cayden970207/nb3-pixel-craft/tree/main/skills/nb3-pixel-scene-craft) | `2:1` Isometric scenes via `5.25×` Domino Reforge (3D Greybox → Pixel Art, Pure-2D Reskin, Lossless Prop Patching) | `npx skills add cayden970207/nb3-pixel-scene-craft` |
 | **🌊 [`pixel-water-and-25d-layers`](https://github.com/cayden970207/pixel-water-and-25d-layers)** | [![Stars](https://img.shields.io/github/stars/cayden970207/pixel-water-and-25d-layers?style=flat-square&logo=github)](https://github.com/cayden970207/pixel-water-and-25d-layers) | Stepped `7/9 FPS` pixel water shaders (Ocean, Waterfall, Creek, Pond) + SDF Walk/Elevation + `2.5D` Depth Occlusion for Godot 4 & Web | `npx skills add cayden970207/pixel-water-and-25d-layers` |
 
 ---
 
-### 1. [`nb3-pixel-character-craft`](https://github.com/cayden970207/nb3-pixel-character-craft) — Characters, Spritesheets & NPC Actions
+### 1. [`nb3-pixel-character-craft`](https://github.com/cayden970207/nb3-pixel-craft) — Characters, Spritesheets & NPC Actions
 
-[![GitHub Repo stars](https://img.shields.io/github/stars/cayden970207/nb3-pixel-character-craft?style=social)](https://github.com/cayden970207/nb3-pixel-character-craft)
+[![GitHub Repo stars](https://img.shields.io/github/stars/cayden970207/nb3-pixel-craft?style=social)](https://github.com/cayden970207/nb3-pixel-craft)
 
 > **3 Camera Perspectives (`iso8` · `topdown4` · `side2`) · 5 Body Archetypes (`32 / 48 / 64 / 128 / Side-64`) · 12 CC0 Style Starters · 28 CC0 2-Bone IK Mannequins (`1,184` frames) · 14 Universal NPC Actions · Interactive WASD Viewer.**  
 > Only **1 NB3 call** for complete Left + Right 2D Side-Scroller cycles (`side2`), **3 calls** for Top-Down 4-Dir, and **5 calls** for Isometric 8-Dir — with `0.00px` horizontal head wobble and `--auto-pitch` native-grid lossless extraction.
 
 | V2 `side2` 2D Side-Scroller Chibi (`2 calls/char`) | `iso8` 8-Dir CC0 2-Bone IK Compass (`5 calls`) |
 | :---: | :---: |
-| ![V2 Side2 Trio Showcase](https://raw.githubusercontent.com/cayden970207/nb3-pixel-character-craft/main/samples/gifs/demo_side2_trio_showcase.gif) | ![Isometric 8-Dir IK Compass](https://raw.githubusercontent.com/cayden970207/nb3-pixel-character-craft/main/samples/gifs/demo_iso8_compass_walk.gif) |
+| ![V2 Side2 Trio Showcase](https://raw.githubusercontent.com/cayden970207/nb3-pixel-craft/main/samples/gifs/demo_side2_trio_showcase.gif) | ![Isometric 8-Dir IK Compass](https://raw.githubusercontent.com/cayden970207/nb3-pixel-craft/main/samples/gifs/demo_iso8_compass_walk.gif) |
 
-👉 **Repo & Full Docs**: https://github.com/cayden970207/nb3-pixel-character-craft
+👉 **Repo & Full Docs**: https://github.com/cayden970207/nb3-pixel-craft
 
 ---
 
-### 2. [`nb3-pixel-scene-craft`](https://github.com/cayden970207/nb3-pixel-scene-craft) — `5.25×` Isometric Pixel Scenes (3D Greybox & Pure-2D)
+### 2. [`nb3-pixel-scene-craft`](https://github.com/cayden970207/nb3-pixel-craft/tree/main/skills/nb3-pixel-scene-craft) — `5.25×` Isometric Pixel Scenes (3D Greybox & Pure-2D)
 
-[![GitHub Repo stars](https://img.shields.io/github/stars/cayden970207/nb3-pixel-scene-craft?style=social)](https://github.com/cayden970207/nb3-pixel-scene-craft)
+[![GitHub Repo stars](https://img.shields.io/github/stars/cayden970207/nb3-pixel-scene-craft?style=social)](https://github.com/cayden970207/nb3-pixel-craft/tree/main/skills/nb3-pixel-scene-craft)
 
 > **3 Clean Modes: Mode A (3D Greybox → `5.25×` Hand-Pixeled Art) · Mode B (Pure-2D Worldview Reskin) · Mode C (Zero-Re-Feed Non-Destructive Prop Replacement).**  
 > Eliminates `2.1×` pixel soup, enforces pixel-exact `(+0, +0)` architectural alignment while unbinding rigid 3D foliage into lush hand-pixeled canopies, and matches unified `1px` espresso-plum structural ink (`#2a1b24`) with `1:1` RPG characters.
 
 ![3D Greybox to 5.25x Hand-Pixeled Isometric Street Wipe](https://raw.githubusercontent.com/cayden970207/nb3-pixel-scene-craft/main/samples/demo_scene_greybox_to_pixel.gif)
 
-👉 **Repo & Full Docs**: https://github.com/cayden970207/nb3-pixel-scene-craft
+👉 **Repo & Full Docs**: https://github.com/cayden970207/nb3-pixel-craft/tree/main/skills/nb3-pixel-scene-craft
 
 ---
 
